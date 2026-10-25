@@ -80,6 +80,30 @@ export const MOCK_TOPICS: Topic[] = [
     questionCount: 97,
   },
   {
+    id: 'tema-13.1',
+    name: 'Tema 13.1',
+    description: 'Microbiología patógenos',
+    questionCount: 272,
+  },
+  {
+    id: 'tema-13.2',
+    name: 'Tema 13.2',
+    description: 'Tinciones, bioquímica y morfología bacteriana',
+    questionCount: 184,
+  },
+  {
+    id: 'tema-13.3',
+    name: 'Tema 13.3',
+    description: 'Medios de cultivo, siembras y antibiograma',
+    questionCount: 305,
+  },
+  {
+    id: 'tema-13.6',
+    name: 'Tema 13.6',
+    description: 'Enfermedades bacterianas',
+    questionCount: 125,
+  },
+  {
     id: 'tema-15',
     name: 'Tema 15',
     description: 'Gases e iones',

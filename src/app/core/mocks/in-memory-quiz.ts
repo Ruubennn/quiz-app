@@ -20,6 +20,10 @@ const QUESTION_LOADERS: Record<string, () => Promise<Question[]>> = {
   'tema-10': () => import('./mock-t10').then((m) => m.QUESTIONS_TEMA_10),
   'tema-11': () => import('./mock-t11').then((m) => m.QUESTIONS_TEMA_11),
   'tema-12': () => import('./mock-t12').then((m) => m.QUESTIONS_TEMA_12),
+  'tema-13.1': () => import('./mock-t13.1').then((m) => m.QUESTIONS_TEMA_13_1),
+  'tema-13.2': () => import('./mock-t13.2').then((m) => m.QUESTIONS_TEMA_13_2),
+  'tema-13.3': () => import('./mock-t13.3').then((m) => m.QUESTIONS_TEMA_13_3),
+  'tema-13.6': () => import('./mock-t13.6').then((m) => m.QUESTIONS_TEMA_13_6),
   'tema-15': () => import('./mock-t15').then((m) => m.QUESTIONS_TEMA_15),
   'tema-16': () => import('./mock-t16').then((m) => m.QUESTIONS_TEMA_16),
 };
