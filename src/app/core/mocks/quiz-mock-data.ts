@@ -104,6 +104,18 @@ export const MOCK_TOPICS: Topic[] = [
     questionCount: 125,
   },
   {
+    id: 'tema-14.1',
+    name: 'Tema 14.1',
+    description: 'Parasitología',
+    questionCount: 114,
+  },
+  {
+    id: 'tema-14.2',
+    name: 'Tema 14.2',
+    description: 'Virus y hongos',
+    questionCount: 263,
+  },
+  {
     id: 'tema-15',
     name: 'Tema 15',
     description: 'Gases e iones',
@@ -114,5 +126,17 @@ export const MOCK_TOPICS: Topic[] = [
     name: 'Tema 16',
     description: 'Metabolismo lipídico',
     questionCount: 115,
+  },
+  {
+    id: 'tema-17',
+    name: 'Tema 17',
+    description: 'Metabolismo de los hidratos de carbono',
+    questionCount: 46,
+  },
+  {
+    id: 'tema-19',
+    name: 'Tema 19',
+    description: 'Genética',
+    questionCount: 282,
   },
 ];
