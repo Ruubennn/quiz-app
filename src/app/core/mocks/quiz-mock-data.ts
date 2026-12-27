@@ -139,4 +139,34 @@ export const MOCK_TOPICS: Topic[] = [
     description: 'Genética',
     questionCount: 282,
   },
+  {
+    id: 'tema-20.1',
+    name: 'Tema 20.1',
+    description: 'Reproducción y seminograma',
+    questionCount: 82,
+  },
+  {
+    id: 'tema-20.3',
+    name: 'Tema 20.3',
+    description: 'Cribados',
+    questionCount: 57,
+  },
+  {
+    id: 'tema-21.1',
+    name: 'Tema 21.1',
+    description: 'Drogas de abuso',
+    questionCount: 38,
+  },
+  {
+    id: 'tema-21.2',
+    name: 'Tema 21.2',
+    description: 'Fármacos',
+    questionCount: 61,
+  },
+  {
+    id: 'tema-22',
+    name: 'Tema 22',
+    description: 'Marcadores tumorales',
+    questionCount: 128,
+  },
 ];

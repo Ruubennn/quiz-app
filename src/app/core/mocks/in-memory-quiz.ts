@@ -30,6 +30,11 @@ const QUESTION_LOADERS: Record<string, () => Promise<Question[]>> = {
   'tema-16': () => import('./mock-t16').then((m) => m.QUESTIONS_TEMA_16),
   'tema-17': () => import('./mock-t17').then((m) => m.QUESTIONS_TEMA_17),
   'tema-19': () => import('./mock-t19').then((m) => m.QUESTIONS_TEMA_19),
+  'tema-20.1': () => import('./mock-t20.1').then((m) => m.QUESTIONS_TEMA_20_1),
+  'tema-20.3': () => import('./mock-t20.3').then((m) => m.QUESTIONS_TEMA_20_3),
+  'tema-21.1': () => import('./mock-t21.1').then((m) => m.QUESTIONS_TEMA_21_1),
+  'tema-21.2': () => import('./mock-t21.2').then((m) => m.QUESTIONS_TEMA_21_2),
+  'tema-22': () => import('./mock-t22').then((m) => m.QUESTIONS_TEMA_22),
 };
 
 @Injectable()
